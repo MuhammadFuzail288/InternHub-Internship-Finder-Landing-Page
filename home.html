@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternHub</title>
+    <style>
+        :root {
+            --bg: #141414;
+            --text: #2bee34;
+            --vulcanico: #ff4103;
+            --dark: #001621;
+            --style: #21F1A8;
+            --nav-height: 80px;
+        }
+
+        * {
+            box-sizing: border-box;
+            padding: 0px;
+            margin: 0px;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--text);
+            line-height: 1.5;
+            padding-top: var(--nav-height);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content:space-between;
+            align-items: center;
+            background-color: var(--dark);
+            width: 100%;
+            height: var(--nav-height);
+            top: 0px;
+            position: fixed;
+            border-bottom: 1px solid var(--vulcanico);
+            z-index: 1000;
+            opacity: 0.8;
+        } 
+        .logo {
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color: #ff4103;
+            margin-left: 30px;
+            font-size: 5vh;
+            text-shadow: 2px 2px 5px var(--style);
+        }
+        span {
+            color: #21F1A8;
+            text-shadow: 2px 2px 5px var(--vulcanico);
+        }
+        .items {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+            font-size: 3.5vh;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            word-spacing:10% ;
+            padding-left: 10px;
+        }
+        
+        .register-btn {
+            background-color: var(--style);
+            color: var(--vulcanico);
+            border-radius: 8px;
+            font-size: 20px;
+            padding: 7px;
+            margin-right: 20px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            border: 2px dashed var(--bg);
+        }
+        .main {
+            text-align: center;
+        }
+        .main h1 {
+            margin-top: 100px;
+            font-size: 50px;
+        }
+        .main p {
+            color: var(--vulcanico);
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+        .Search-bar {
+            background-color: var(--bg);
+            padding: 1rem;
+            display: flex;
+            gap: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            border: 1px solid var(--style);
+            border-radius: 10px;
+            flex-wrap: wrap;
+        }
+
+        .Search-bar select, .Search-bar input {
+            flex: 1;
+            border: 2px solid var(--style);
+            background-color: #21F1A8;
+            padding: 0.8rem;
+            border-radius: 8px;   
+        }
+
+        .search {
+            background-color: var(--vulcanico);
+            padding: 1.2vh;
+            border-radius: 8px;
+            font-size: 20px;
+        }
+
+        .Search-bar select:focus, .Search-bar input:focus {
+            border-color: var(--vulcanico);
+        }
+
+        .listings {
+            margin-top: 130px;
+            margin-left: 30px;
+            padding-left: 10px;
+            border-left: 5px solid var(--vulcanico);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="logo">Intern<span>Hub</span></a>
+            <ul class="items">
+                <li><a >Home</a></li>
+                <li><a>Find Internship</a></li>
+                <li><a>Companies</a></li>
+                <li><a>For Employee</a></li>
+            </ul>
+            <button class="register-btn"><a>Company Register</a></button>
+        </nav>
+    </header>
+    
+    <section class="main">
+        <h1><b>Find your Perfect Internship</b></h1>
+        <p>Connecting students with top companies. Search by education and location</p>
+        
+        <div class="Search-bar">
+            <select id="eduaction">
+                <option value="">All Education</option>
+                <option value="cs">computer Science</option>
+                <option value="Business">Business</option>
+                <option value="design">Design</option>
+                <option value="engineering">Engineering</option>
+            </select>
+
+            <select id="location">
+                <option value="">All Location</option>
+                <option value="Quetta">Quetta</option>
+                <option value="isl">Islamabad</option>
+                <option value="Lahore">Lahore</option>
+                <option value="Karachi">Karachi</option>
+            </select>
+
+            <input type="text" placeholder="Keyword(e.g. Frontend)">
+            <button class="search">Search</button>
+        </div>
+    </section>
+    <section class="listings">
+        <h2>Latest Internship Opportunities</h2>
+    </section>
+    <script>
+
+    </script>
+</body>
+</html>
